@@ -21,8 +21,8 @@ const Footer = () => {
     for (let i = 0; i < socialLinks.length; i++) {
       const link = socialLinks[i];
       links.push(
-        <a key={i} href={link.url} title={link.title}>
-          <i className={link.icon}></i>
+        <a key={i} href={link.url} title={link.title} aria-label={link.title || link.url}>
+          <i className={link.icon} aria-hidden="true"></i>
         </a>
       );
     }
