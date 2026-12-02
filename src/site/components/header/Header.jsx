@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
-import { Link, useNavigate, useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import "./Header.css";
 
 const Header = ({ scrollToSection }) => {
@@ -24,7 +24,6 @@ const Header = ({ scrollToSection }) => {
     setFeaturesSubmenuOpen(false);
     setAnimationsSubmenuOpen(false);
   };
-  const navigate = useNavigate();
   const location = useLocation();
   const [listActivedFeatures, setListActivedFeatures] = useState([]);
   const [listActivedAnimations, setListActivedAnimations] = useState([]);
@@ -114,9 +113,7 @@ const Header = ({ scrollToSection }) => {
     closeMenus();
   }, [location.pathname]);
 
-  const handleLogoClick = () => {
-    navigate("/");
-  };
+
 
   const renderMenu = () => {
     const checkHomePage = location.pathname === "/";
@@ -372,13 +369,9 @@ const Header = ({ scrollToSection }) => {
   return (
     <header className="header" ref={headerRef}>
       <div className="header-content">
-        <h1
-          className="site-title"
-          onClick={handleLogoClick}
-          style={{ cursor: "pointer" }}
-        >
+        <Link to="/" className="site-title">
           Zymuk Page
-        </h1>
+        </Link>
         <button
           className="menu-toggle"
           onClick={toggleMenu}
