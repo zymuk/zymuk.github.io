@@ -360,6 +360,32 @@
   display: none;
 }
 
+/* Skip to main content link — hidden by default, becomes visible on focus
+   so keyboard users can bypass the header navigation and jump straight to
+   page content. */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 9999;
+}
+.skip-link:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 0.5rem 1rem;
+  margin: 1rem;
+  background: #001f3f;
+  color: #fff;
+  text-decoration: underline;
+  border: 2px solid #fff;
+  font-weight: 700;
+  border-radius: 4px;
+}
+
 /* Sections */
 .container .section {
   box-sizing: border-box;

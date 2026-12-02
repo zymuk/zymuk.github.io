@@ -109,9 +109,12 @@ const SiteInner = () => {
 
   return (
     <div className="container" data-home-skin={skinAttr}>
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
       <Header scrollToSection={scrollToSection} />
       <ReminderAlarm />
-      <div className="siteContent">
+      <div className="siteContent" id="main-content">
         <Suspense fallback={<div className="site-loading">Loading...</div>}>
           <Routes>
             <Route path="/" element={<Home />} />
