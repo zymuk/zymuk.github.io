@@ -219,7 +219,7 @@ const Calculator = () => {
               <button onClick={() => handleClick("exp(")} className="btn">
                 exp
               </button>
-              <button onClick={() => handleClick("^")} className="btn">
+              <button onClick={() => handleClick("^")} className="btn" aria-label="Power">
                 ^
               </button>
               <button onClick={() => handleClick("√(")} className="btn">
@@ -239,7 +239,7 @@ const Calculator = () => {
               <button onClick={handleClear} className="btn clear">
                 C
               </button>
-              <button onClick={handleDelete} className="btn delete">
+              <button onClick={handleDelete} className="btn delete" aria-label="Delete last character">
                 ⌫
               </button>
               <button onClick={() => handleClick("4")} className="btn">
@@ -278,7 +278,7 @@ const Calculator = () => {
               <button onClick={() => handleClick(".")} className="btn">
                 .
               </button>
-              <button onClick={() => handleClick("")} className="btn">
+              <button onClick={() => handleClick("")} className="btn" aria-label="Times ten to the power of">
                 x10ª
               </button>
               <button onClick={() => handleClick("")} className="btn">
